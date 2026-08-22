@@ -1,0 +1,271 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+body {
+    font-family: 'Noto Sans SC', 'Noto Sans CJK SC', 'Plangothic P1', 'Plangothic P2', sans-serif;
+    background-color: #0a0a0a;
+    color: #f0f0f0;
+}
+* h1{
+    font-size:50px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+* h2{
+    font-size: 20px;
+    font-weight:normal;
+    margin-bottom: 10px;
+}
+.logo {
+    font-size: 35px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color:#ff0000 
+}
+.logo img {
+    width: 60px;
+    height: auto;
+    white-space: nowrap;
+}
+.nav_bar {
+    position: fixed;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 5px 20px;
+    width: 100%;
+    z-index: 1000;
+    background-color: #1a1a1ad3;
+}
+.nav_links {
+    display: flex;
+    gap: 15px;
+    list-style-type: none;
+    
+}
+.nav_links a {
+    color:#f0f0f0;
+    transition: color 0.3s ease;
+    text-decoration: none;
+}
+.nav_links a:hover {
+    color: #fee71a;
+}
+section {
+    border-bottom: #383838 solid 1px;
+    padding: 20px;
+    min-height:80vh;
+}
+#home {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background:
+    linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), 
+    url('地球背景.png') no-repeat center ;
+    background-size: cover;
+}
+
+
+#important_events {
+    background:
+    linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), 
+    url('斯普特尼克1号发射.png') no-repeat center ;
+    background-size: cover;
+}
+section div.history_box {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    margin-top: 20px;
+}
+section div.history_box div.img_box {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+section div.history_box div.img_box img {
+    width: 20%;
+    height: auto;
+    border-radius: 10px;
+}
+section div.history_box div.img_box img.R-7 {
+    width: 20%;
+    height: auto;
+    border-radius: 10px;
+    margin-right:300px;
+}
+section div.history_box div.text_box{
+    flex: 1;
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+section div.history_box div.img_box img.Vostok-1_img{
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+
+#time_line {
+    display: flex;
+    flex-direction: column;
+    background:
+    linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), 
+    url('俯瞰地球.png') no-repeat center ;
+    background-size: cover;
+}
+.up_time_line_box, .down_time_line_box {
+    flex: 1;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+.up_time_line_box {
+    margin-top: 100px;
+    margin-right: 150px;
+}
+.down_time_line_box {
+    margin-left: 180px;
+    margin-bottom: 100px;
+}
+.mid_time_line_box {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.mid_time_line_box img{
+    width:100%;
+    height:auto;
+}
+.inside_time_line_box {
+    flex: 1;
+}
+.inside_time_line_box table{
+    height: auto;
+    width: 300px;
+    background-color:none;
+    color: #f0f0f0;
+    border:none;
+}
+.inside_time_line_box table th, .inside_time_line_box table td {
+    border: none;
+    padding: 10px;
+    text-align: center;
+}
+.inside_time_line_box table th{
+    font-size:30px
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+section div.rocket_box {
+    display: flex;
+    flex-direction: row;
+    align-items: stretch;
+    justify-content: space-between;
+    gap: 20px;
+    margin-top: 20px;
+}
+section div.rocket_box div.inside_rocket_box {
+    flex:1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+}
+section div.rocket_box div.inside_rocket_box img {
+    flex: 1;
+    width:100%;
+    object-fit: cover;
+    transition: filter 0.3s ease;
+}
+section div.rocket_box div.inside_rocket_box:hover img {
+    filter: brightness(0.3);
+}
+section div.rocket_box div.inside_rocket_box p {
+    margin-top: auto;
+    margin-bottom: 0;
+    text-align: center;
+}
+.introduce{
+    position: absolute;
+    inset: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+.inside_rocket_box:hover .introduce {
+    opacity: 1;
+}
+.introduce table{
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.8);
+    color: #f0f0f0;
+    border-collapse: collapse;
+}
+.introduce th, td {
+    padding: 10px;
+    border: 1px solid #f0f0f0;
+    text-align: center;
+}
+
+section div.human_box {
+    display: flex;
+    flex-direction: row;
+    align-items: stretch;
+    justify-content: space-between;
+    gap: 20px;
+    margin-top: 20px;
+}
+section div.human_box div.inside_human_box {
+    flex:1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+}
+section div.human_box div.inside_human_box img {
+    flex: 1;
+    width:100%;
+    object-fit: cover;
+    transition: filter 0.3s ease;
+}
+section div.human_box div.inside_human_box:hover img {
+    filter: brightness(0.3);
+}
+section div.human_box div.inside_human_box p {
+    margin-top: auto;
+    margin-bottom: 0;
+    text-align: center;
+}
+
+.inside_human_box:hover .introduce {
+    opacity: 1;
+}
